@@ -1,0 +1,149 @@
+{
+  "model": "sonnet",
+  "permissions": {
+    "deny": [
+      "mcp__claude_ai_Meta_ads_Pro__add_catalog_product",
+      "mcp__claude_ai_Meta_ads_Pro__add_users_to_audience",
+      "mcp__claude_ai_Meta_ads_Pro__archive_custom_conversion",
+      "mcp__claude_ai_Meta_ads_Pro__bulk_create_ad_creatives",
+      "mcp__claude_ai_Meta_ads_Pro__bulk_create_ads",
+      "mcp__claude_ai_Meta_ads_Pro__bulk_update_ads",
+      "mcp__claude_ai_Meta_ads_Pro__bulk_update_adsets",
+      "mcp__claude_ai_Meta_ads_Pro__bulk_update_campaigns",
+      "mcp__claude_ai_Meta_ads_Pro__bulk_upload_ad_images",
+      "mcp__claude_ai_Meta_ads_Pro__bulk_upload_ad_videos",
+      "mcp__claude_ai_Meta_ads_Pro__cancel_reach_frequency_reservation",
+      "mcp__claude_ai_Meta_ads_Pro__create_ad",
+      "mcp__claude_ai_Meta_ads_Pro__create_ad_creative",
+      "mcp__claude_ai_Meta_ads_Pro__create_ad_delivery_push",
+      "mcp__claude_ai_Meta_ads_Pro__create_ad_rule",
+      "mcp__claude_ai_Meta_ads_Pro__create_ad_study",
+      "mcp__claude_ai_Meta_ads_Pro__create_adset",
+      "mcp__claude_ai_Meta_ads_Pro__create_budget_schedule",
+      "mcp__claude_ai_Meta_ads_Pro__create_campaign",
+      "mcp__claude_ai_Meta_ads_Pro__create_carousel_ad_creative",
+      "mcp__claude_ai_Meta_ads_Pro__create_catalog",
+      "mcp__claude_ai_Meta_ads_Pro__create_collection_ad",
+      "mcp__claude_ai_Meta_ads_Pro__create_creatives_from_drive_folder",
+      "mcp__claude_ai_Meta_ads_Pro__create_creatives_from_dropbox_folder",
+      "mcp__claude_ai_Meta_ads_Pro__create_custom_audience",
+      "mcp__claude_ai_Meta_ads_Pro__create_custom_conversion",
+      "mcp__claude_ai_Meta_ads_Pro__create_existing_post_ad_creative",
+      "mcp__claude_ai_Meta_ads_Pro__create_facebook_comment_reply",
+      "mcp__claude_ai_Meta_ads_Pro__create_instagram_comment",
+      "mcp__claude_ai_Meta_ads_Pro__create_instagram_comment_reply",
+      "mcp__claude_ai_Meta_ads_Pro__create_instagram_upcoming_event",
+      "mcp__claude_ai_Meta_ads_Pro__create_instant_experience",
+      "mcp__claude_ai_Meta_ads_Pro__create_lead_gen_form",
+      "mcp__claude_ai_Meta_ads_Pro__create_lookalike_audience",
+      "mcp__claude_ai_Meta_ads_Pro__create_page_backed_instagram_account",
+      "mcp__claude_ai_Meta_ads_Pro__create_product_set",
+      "mcp__claude_ai_Meta_ads_Pro__create_reach_frequency_prediction",
+      "mcp__claude_ai_Meta_ads_Pro__create_value_rule_set",
+      "mcp__claude_ai_Meta_ads_Pro__create_video_upload_url",
+      "mcp__claude_ai_Meta_ads_Pro__delete_ad_creative",
+      "mcp__claude_ai_Meta_ads_Pro__delete_ad_image",
+      "mcp__claude_ai_Meta_ads_Pro__delete_ad_rule",
+      "mcp__claude_ai_Meta_ads_Pro__delete_ad_study",
+      "mcp__claude_ai_Meta_ads_Pro__delete_ad_video",
+      "mcp__claude_ai_Meta_ads_Pro__delete_budget_schedule",
+      "mcp__claude_ai_Meta_ads_Pro__delete_catalog_products",
+      "mcp__claude_ai_Meta_ads_Pro__delete_custom_audience",
+      "mcp__claude_ai_Meta_ads_Pro__delete_facebook_comment",
+      "mcp__claude_ai_Meta_ads_Pro__delete_facebook_page_post",
+      "mcp__claude_ai_Meta_ads_Pro__delete_instagram_comment",
+      "mcp__claude_ai_Meta_ads_Pro__delete_value_rule_set",
+      "mcp__claude_ai_Meta_ads_Pro__duplicate_ad",
+      "mcp__claude_ai_Meta_ads_Pro__duplicate_adset",
+      "mcp__claude_ai_Meta_ads_Pro__duplicate_campaign",
+      "mcp__claude_ai_Meta_ads_Pro__duplicate_creative",
+      "mcp__claude_ai_Meta_ads_Pro__duplicate_lead_gen_form",
+      "mcp__claude_ai_Meta_ads_Pro__manage_account_slots",
+      "mcp__claude_ai_Meta_ads_Pro__manage_partnership_ad_permission",
+      "mcp__claude_ai_Meta_ads_Pro__publish_facebook_page_post",
+      "mcp__claude_ai_Meta_ads_Pro__publish_instagram_media",
+      "mcp__claude_ai_Meta_ads_Pro__publish_lead_gen_draft_form",
+      "mcp__claude_ai_Meta_ads_Pro__remove_branded_content_ad_permission",
+      "mcp__claude_ai_Meta_ads_Pro__remove_page_webhook_subscription",
+      "mcp__claude_ai_Meta_ads_Pro__remove_users_from_audience",
+      "mcp__claude_ai_Meta_ads_Pro__reserve_reach_frequency_prediction",
+      "mcp__claude_ai_Meta_ads_Pro__send_branded_content_ad_permission_request",
+      "mcp__claude_ai_Meta_ads_Pro__send_page_message",
+      "mcp__claude_ai_Meta_ads_Pro__set_facebook_comment_visibility",
+      "mcp__claude_ai_Meta_ads_Pro__set_instagram_comment_visibility",
+      "mcp__claude_ai_Meta_ads_Pro__set_instagram_media_comments_enabled",
+      "mcp__claude_ai_Meta_ads_Pro__set_page_webhook_subscription",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad_account",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad_creative",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad_creative_features",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad_rule",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad_study",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad_url_tags",
+      "mcp__claude_ai_Meta_ads_Pro__update_ad_video",
+      "mcp__claude_ai_Meta_ads_Pro__update_adset",
+      "mcp__claude_ai_Meta_ads_Pro__update_campaign",
+      "mcp__claude_ai_Meta_ads_Pro__update_catalog_product",
+      "mcp__claude_ai_Meta_ads_Pro__update_custom_audience",
+      "mcp__claude_ai_Meta_ads_Pro__update_custom_conversion",
+      "mcp__claude_ai_Meta_ads_Pro__update_facebook_page_post",
+      "mcp__claude_ai_Meta_ads_Pro__update_lead_gen_form_status",
+      "mcp__claude_ai_Meta_ads_Pro__update_value_rule_set",
+      "mcp__claude_ai_Meta_ads_Pro__upload_ad_image",
+      "mcp__claude_ai_Meta_ads_Pro__upload_ad_video",
+      "mcp__claude_ai_Meta_ads_Pro__upload_ad_video_file",
+      "mcp__claude_ai_Meta_ads_Pro__upload_conversion_events",
+      "mcp__plugin_small-business_gmail__send_message",
+      "mcp__plugin_small-business_gmail__forward",
+      "mcp__plugin_small-business_gmail__reply",
+      "mcp__claude_ai_Google_Drive__share_file",
+      "mcp__claude_ai_Google_Drive__trash_file",
+      "mcp__claude_ai_Canva__publish-brand-template",
+      "mcp__claude_ai_Canva__comment-on-design",
+      "mcp__claude_ai_Canva__reply-to-comment",
+      "Bash(cat .env*)",
+      "Bash(cat ./.env*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "mcp__claude_ai_Gmail__send_message",
+      "mcp__claude_ai_Gmail__forward",
+      "mcp__claude_ai_Gmail__reply"
+    ]
+  },
+  "_note": "Two layers. The hook (guard.py) blocks by action on any account. The deny list blocks the exact names used on the original Mac. Edit deliberately, never to bypass.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*|Bash|Read|Edit|Write|Grep|Glob",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\" || exit 2",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/route.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/route.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

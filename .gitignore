@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+outputs/
+# client work stays out of git; only the shared proposals/_*.md references are kept
+proposals/*/
+__pycache__/
+.DS_Store
+*client_secret*.json
+token*.json
+# client information stays out of git: it lives in Drive and on this computer
+brands/*/
+!brands/prospects/
+brands/prospects/*
+!brands/prospects/_template-prospect.md
