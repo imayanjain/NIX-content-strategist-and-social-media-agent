@@ -78,3 +78,6 @@ If something is not connected, agents write markdown to `outputs/<brand>/` and s
 - Compliance and market ad-rule specifics are marked `verify`: they are not sourced from memory.
 - Tested from a fresh copy on 29 Dec 2026: every specialist and skill on one real request, the safety block on a dummy connector, and refusals. **Not tested:** Canva, Sheets, Slides, Meta Ads, YouTube sign-in, paid scraping, Chrome, speech accuracy, and Windows.
 - The safety block needs `python3`. Without it every tool call is stopped, on purpose. It cannot see clicks inside a browser.
+
+## Licence
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Ayan Jain. It covers the agent and the Hack docs.
